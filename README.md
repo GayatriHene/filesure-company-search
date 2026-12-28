@@ -52,3 +52,35 @@ filesure-company-search/
 │   └── companies.csv
 ├── ai-chats/
 └── README.md
+    filesure-company-search/
+    ├── index.html
+    ├── README.md
+    ├── data/
+    │   └── companies.csv
+    ├── css/
+    │   └── style.css
+    ├── js/
+    │   ├── data.js
+    │   ├── search.js
+    │   └── app.js
+    └── ai-chats/
+
+## How to Run Locally
+
+1. Clone or download this repository.
+2. Open the project folder in VS Code.
+3. Install the Live Server extension.
+4. Right-click index.html.
+5. Select Open with Live Server.
+
+## Live Website
+
+https://filesure-company-search-wine.vercel.app
+
+## GitHub Repository
+
+https://github.com/GayatriHene/filesure-company-search
+
+## Developer
+
+Gayatri Hene
