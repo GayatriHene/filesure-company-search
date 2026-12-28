@@ -75,11 +75,11 @@ filesure-company-search/
 
 ## Live Website
 
-https://filesure-company-search-wine.vercel.app
+[Visit FileSure Website](https://filesure-company-search-wine.vercel.app)
 
 ## GitHub Repository
 
-https://github.com/GayatriHene/filesure-company-search
+[View GitHub Repository](https://github.com/GayatriHene/filesure-company-search)
 
 ## Developer
 
