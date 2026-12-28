@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FileSure | Company Search</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a class="logo" href="#">FileSure<span>.</span></a>
+      <span class="nav-label">COMPANY INTELLIGENCE</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">INDIAN COMPANY DIRECTORY</p>
+        <h1>Find the right company.<br>With confidence.</h1>
+        <p class="hero-description">
+          Search Indian companies by name, previous name or company number.
+        </p>
+
+        <div class="search-box">
+          <span class="search-icon">⌕</span>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Enter company name or company number..."
+            autocomplete="off"
+          >
+          <button id="searchButton">Search</button>
+        </div>
+        <p class="search-hint">You can also search using a previous company name.</p>
+      </div>
+    </section>
+
+    <section class="container results-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">EXPLORE THE DIRECTORY</p>
+          <h2>Company search results</h2>
+          <p id="resultCount">Loading company data...</p>
+        </div>
+      </div>
+
+      <div class="filters">
+        <select id="stateFilter">
+          <option value="">All states</option>
+        </select>
+
+        <select id="statusFilter">
+          <option value="">All statuses</option>
+        </select>
+
+        <select id="sortSelect">
+          <option value="relevance">Sort: Relevance</option>
+          <option value="name">Name: A to Z</option>
+          <option value="name-desc">Name: Z to A</option>
+        </select>
+
+        <button id="clearFilters" class="clear-button">Clear filters</button>
+      </div>
+
+      <div id="results" class="results-grid">
+        <div class="loading">Loading companies...</div>
+      </div>
+
+      <div id="companyDetails" class="details-panel" hidden></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>FileSure · Company Search Platform</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.1.0"></script>
+  <script src="js/data.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
