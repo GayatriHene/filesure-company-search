@@ -1,3 +1,4 @@
+
 # FileSure – Company Search Platform
 
 FileSure is a company search platform that helps users find company records using company names, previous company names, and company numbers.
@@ -42,28 +43,17 @@ Dataset fields:
 ```text
 filesure-company-search/
 ├── index.html
+├── README.md
+├── data/
+│   └── companies.csv
 ├── css/
 │   └── style.css
 ├── js/
 │   ├── data.js
 │   ├── search.js
 │   └── app.js
-├── data/
-│   └── companies.csv
-├── ai-chats/
-└── README.md
-    filesure-company-search/
-    ├── index.html
-    ├── README.md
-    ├── data/
-    │   └── companies.csv
-    ├── css/
-    │   └── style.css
-    ├── js/
-    │   ├── data.js
-    │   ├── search.js
-    │   └── app.js
-    └── ai-chats/
+└── ai-chats/
+```
 
 ## How to Run Locally
 
