@@ -1,3 +1,6 @@
+Conversation Share Link:
+[https://chatgpt.com/share/6b328e76-ba70-83e8-a694-b23a548bb0d3]
+
 # Explain Company Search Task (1)
 
 **User:** Anonymous  

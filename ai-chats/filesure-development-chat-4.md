@@ -1,3 +1,6 @@
+Conversation Share Link:
+[https://chatgpt.com/share/6b3567c6-0f0c-83ec-956d-8c3530067feb]
+
 # Copy Full Conversation!
 
 **User:** Anonymous  
